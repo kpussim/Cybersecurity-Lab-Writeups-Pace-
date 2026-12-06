@@ -1,6 +1,6 @@
 # Cybersecurity Lab Write-Ups & Technical Reports
 
-Defensive cybersecurity lab reports, packet forensics analyses, and incident response write-ups completed during my **Computer Science (B.S.) & Cybersecurity Minor** at **Pace University** (Class of Dec 2026).
+Defensive cybersecurity lab reports, packet forensics analyses, and incident response write-ups completed during my Computer Science (B.A.) & Cybersecurity Minor at Pace University (Class of Dec 2026).
 
 ## Lab Index
 
