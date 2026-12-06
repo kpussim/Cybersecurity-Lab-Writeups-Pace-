@@ -1,2 +1,2 @@
 # Cybersecurity-Lab-Writeups-Pace-
-Defensive cybersecurity lab reports and write-ups covering network defense, packet forensics (Wireshark/TShark), SIEM log hunting, and host hardening from my time at Pace University.
+Technical lab reports and incident response write-ups completed during my Cybersecurity minor at Pace University. Covers isolated Windows Hyper-V and cyber-range labs focused on traffic analysis, firewall auditing, Wazuh SIEM telemetry, and digital forensics.
