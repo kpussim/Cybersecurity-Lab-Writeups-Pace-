@@ -14,6 +14,6 @@ Defensive cybersecurity lab reports, packet forensics analyses, and incident res
 ---
 
 ## Lab Environments & Methodology
-* **Virtualization & Range Infrastructure:** Multi-VM isolated lab topologies built in **Windows Hyper-V**, **XP Cyber Range**, and **Kali/Ubuntu Linux** environments.
-* **Competitions:** Applied these defensive triage and log-hunting workflows in **National Cyber League (NCL)** individual/team games and **CCDC-modeled** incident response simulations.
+* **Virtualization & Range Infrastructure:** Multi-VM isolated lab topologies built in Windows Hyper-V, XP Cyber Range, and Kali/Ubuntu Linux environments.
+* **Competitions:** Applied these defensive triage and log-hunting workflows in National Cyber League (NCL) individual/team games and CCDC-modeled incident response simulations.
 * **Sanitization Note:** All IP addresses, hostnames, and captured artifacts in these reports come strictly from isolated academic lab ranges.
